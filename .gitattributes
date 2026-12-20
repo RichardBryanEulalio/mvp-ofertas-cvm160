@@ -1,2 +1,4 @@
 # Os arquivos de dados sao copias byte a byte da fonte da CVM: sem conversao de fim de linha.
 dados/** -text
+# O notebook entregue tambem vai sem conversao, para bater com a versao do Colab.
+*.ipynb -text
